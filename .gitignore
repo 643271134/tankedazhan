@@ -1,0 +1,46 @@
+.venv/
+venv/
+ENV/
+.env
+.env.local
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg-info/
+build/
+dist/
+.Python
+pip-wheel-metadata/
+*.egg
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.sqlite3
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+# Distribution / packaging
+*.egg-info/
+
+# Local settings
+local_settings.py
+
+# Ignore editor swap/temp files
+*~
+*.swp
+
+# Windows thumbnail cache
+Thumbs.db
+
+# macOS
+.DS_Store
+
